@@ -1,3 +1,4 @@
 station_time_local,station_time_utc,fetched_at_utc,data_lag_min,temp_c,dew_c,apptemp_c,wchill_c,heatindex_c,hum_pct,press_hpa,press_trend_hpa_hr,wspeed_kmh,wgust_kmh,bearing_deg,wdir_cardinal,beaufort,rfall_day_mm,rrate_mm_hr,rhour_mm,temp_trend_txt,press_trend_txt,last_rain_iso,qc_flag
 2026-12-20 10:57:00,2026-12-20T08:57:00Z,2026-12-20T08:59:15Z,2.3,4.6,-7.8,-0.2,2.2,4.6,40,1022.4,-0.1,9.8,11.2,255,WSW,F2,0.3,0,0,Rising,Falling slowly,2026-12-20 03:34,HUM_FLATLINE_TODAY
 2026-12-21 16:30:00,2026-12-21T14:30:00Z,2026-12-21T14:31:29Z,1.5,6.2,-6.4,0.4,3.1,6.2,40,1016.9,-0.3,15.6,22,244,WSW,F3,5.7,3.6,0.9,Rising,Falling slowly,2026-12-21 16:28,HUM_FLATLINE_TODAY
+2026-12-22 00:12:00,2026-12-21T22:12:00Z,2026-12-21T22:12:25Z,0.4,4.5,-7.9,-1.5,1,4.5,40,1014.1,-0.4,16.1,22,226,SW,F3,0.3,0,1.2,Falling,Falling slowly,2026-12-22 00:05,OK
