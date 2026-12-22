@@ -4,8 +4,8 @@ Reproducible R pipeline and live meteorological monitoring workflow accompanying
 **"Spatial Cross-Checking and Gap-Aware Masking Safeguard Environmental Cold-Stress and Wearable Heart-Rate Variability Pipelines"** (Spyridon Kontos, 2026).
 
 - **Software Archive (Zenodo DOI):** `https://doi.org/[INSERT SOFTWARE DOI AFTER v1.0.0 RELEASE]`
-- **Dataset Archive (Zenodo DOI):** `https://doi.org/[INSERT RESERVED DATASET DOI]`
-- **Preprint (medRxiv / arXiv):** `[INSERT PREPRINT DOI]`
+- **Dataset Archive (Zenodo DOI):** https://doi.org/10.5281/zenodo.25536846
+- - **Preprint (medRxiv / arXiv):** `[INSERT PREPRINT DOI]`
 
 ## Repository Structure
 
