@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or workflow, please cite it as below."
+type: software
+title: "kitheron-biomet-nonlinear: Spatial-Graph Quality Control and Gap-Aware Nonlinear HRV Analysis Pipeline"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: MIT
+repository-code: "https://github.com/spyridonkontos/kitheron-biomet-nonlinear"
+authors:
+  - family-names: "Kontos"
+    given-names: "Spyridon"
+    orcid: "https://orcid.org/0009-0007-9396-6494"
+    affiliation: "Department of Preventive Medicine, Epidemiology and Medical Statistics, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece"
+keywords:
+  - heart rate variability
+  - spatial kriging
+  - graph Laplacian
+  - sample entropy
+  - permutation entropy
+  - sensor quality control
+  - R
