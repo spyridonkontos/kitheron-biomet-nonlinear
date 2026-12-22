@@ -4,3 +4,7 @@
 .Ruserdata
 .DS_Store
 ._*
+
+data/cumulus_logs/
+._*
+._*

@@ -1,0 +1,5 @@
+method,n_days,cv,rmse_c,mae_c,r2
+Naive 4-Lead Mean,46,5-fold contiguous,5.466,5.255,-0.1415
+Isotropic Matern Kriging,46,5-fold contiguous,1.982,1.343,0.85
+Anisotropic Matern Kriging,46,5-fold contiguous,1.623,1.182,0.8994
+Empirical Covariance BLUP,46,5-fold contiguous,1.602,1.249,0.9019
